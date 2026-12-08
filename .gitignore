@@ -1,0 +1,19 @@
+# Recorded audio (may contain people's voices)
+*.wav
+recording*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local config and keys
+.env
+*.pem
+id_rsa*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

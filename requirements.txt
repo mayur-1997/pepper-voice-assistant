@@ -1,0 +1,7 @@
+openai-whisper
+torch
+sounddevice
+numpy
+scipy
+webrtcvad
+requests
